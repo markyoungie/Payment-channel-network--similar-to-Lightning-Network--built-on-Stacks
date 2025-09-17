@@ -200,7 +200,6 @@
     (ok true)
   )
 )
-
 ;; Update channel state (off-chain state commitment)
 (define-public (update-channel-state 
   (channel-id uint) 
