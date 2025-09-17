@@ -400,7 +400,6 @@
     (ok true)
   )
 )
-
 ;; Claim HTLC with preimage
 (define-public (claim-htlc 
   (channel-id uint)
