@@ -66,7 +66,6 @@
     timestamp: uint
   }
 )
-
 ;; Routing table for payment paths
 (define-map routing-table
   {from: principal, to: principal}
