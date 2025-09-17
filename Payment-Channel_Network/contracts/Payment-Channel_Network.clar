@@ -122,7 +122,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new payment channel
 (define-public (create-channel (party-b principal) (initial-deposit uint))
   (let (
