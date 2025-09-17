@@ -357,7 +357,6 @@
     )
   )
 )
-
 ;; Create Hash Time Locked Contract (HTLC) for routing payments
 (define-public (create-htlc 
   (channel-id uint)
