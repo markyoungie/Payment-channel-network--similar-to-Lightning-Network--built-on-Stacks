@@ -55,7 +55,6 @@
     claimed: bool
   }
 )
-
 ;; Channel commitments (signed states)
 (define-map channel-commitments
   {channel-id: uint, nonce: uint}
