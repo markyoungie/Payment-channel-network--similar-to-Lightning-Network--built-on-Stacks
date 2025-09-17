@@ -286,7 +286,6 @@
     (ok true)
   )
 )
-
 ;; Unilateral channel close (dispute)
 (define-public (close-channel-unilateral (channel-id uint))
   (let (
