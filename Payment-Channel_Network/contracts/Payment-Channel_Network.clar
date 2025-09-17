@@ -240,7 +240,6 @@
     (ok true)
   )
 )
-
 ;; Cooperative channel close
 (define-public (close-channel-cooperative 
   (channel-id uint)
