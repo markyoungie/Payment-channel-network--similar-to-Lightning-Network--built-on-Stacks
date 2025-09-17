@@ -315,7 +315,6 @@
     (ok true)
   )
 )
-
 ;; Finalize disputed channel after timeout
 (define-public (finalize-disputed-channel (channel-id uint))
   (let (
