@@ -100,7 +100,6 @@
 (define-private (increment-time)
   (var-set event-nonce (+ (var-get event-nonce) u1))
 )
-
 ;; Check if user is party to channel
 (define-private (is-channel-party (channel-id uint) (user principal))
   (match (map-get? channels channel-id)
