@@ -165,7 +165,6 @@
     (ok channel-id)
   )
 )
-
 ;; Party B accepts and funds the channel
 (define-public (fund-channel (channel-id uint) (amount uint))
   (let (
