@@ -108,7 +108,6 @@
     false
   )
 )
-
 ;; Get user balance in channel
 (define-private (get-user-channel-balance (channel-id uint) (user principal))
   (match (map-get? channels channel-id)
